@@ -8,7 +8,7 @@
         logoUrl: 'TRUBET222_Logo.webp',
         bannerUrl: 'Trubet222_banner.webp',
         links: {
-            line: '' // Leave blank to disable both the banner and LINE links.
+            line: 'https://rebrand.ly/Trubet222CS' // Leave blank to disable both the banner and LINE links.
         },
         frequency: 'every-load', // Options: 'every-load', 'once-per-session', 'once-per-day'
         debugMode: false,              // Set to true to force show on local development
